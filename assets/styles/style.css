@@ -17,7 +17,7 @@ html {
 }
 @font-face {
   font-family: "neue-haas-grotesk-display, sans-serif";
-  src: url("/assets/fonts/NeueHaasDisplayLight.ttf") format("truetype");
+  src: url("../fonts/NeueHaasDisplayLight.ttf") format("truetype");
   font-style: normal;
   font-display: swap;
 }
